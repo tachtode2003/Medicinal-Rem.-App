@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:name=".MainActivity2"
+    android:exported="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@drawable/uu"
+    android:animateLayoutChanges="true"
+    tools:context=".MainActivity">
+
+    <!-- App Logo -->
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/rr"
+        tools:ignore="ContentDescription,HardcodedText" />
+
+    <!-- App Title -->
+    <TextView
+        android:layout_width="288dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="@string/smart_medicine_reminder"
+        android:textColor="@color/black"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        tools:ignore="TextSizeCheck" />
+
+    <!-- Welcome Message -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="34dp"
+        android:layout_marginBottom="24dp"
+        android:text="Stay healthy. Never miss a dose!"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        tools:ignore="HardcodedText" />
+
+    <!-- Add Medicine Button -->
+    <Button
+        android:id="@+id/btnAddMedicine"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/buttonColor"
+        android:paddingHorizontal="30dp"
+        android:paddingVertical="14dp"
+        android:text="➕ Add Medicine Reminder"
+        android:textColor="#263238"
+        tools:ignore="HardcodedText" />
+
+    <!-- Track Vitals Button -->
+    <Button
+        android:id="@+id/btnVitals"
+        android:layout_width="238dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/buttonColor"
+        android:paddingHorizontal="30dp"
+        android:paddingVertical="14dp"
+        android:text="💓 Track Vitals"
+        android:textColor="#263238"
+        tools:ignore="HardcodedText" />
+
+    <!-- Delete All Reminders Button -->
+    <Button
+        android:id="@+id/btnDeleteReminders"
+        android:layout_width="239dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#FF3D00"
+        android:paddingHorizontal="30dp"
+        android:paddingVertical="14dp"
+        android:text="🗑 Delete All Reminders"
+        android:textColor="#212121"
+        tools:ignore="HardcodedText,TextContrastCheck" />
+
+</LinearLayout>

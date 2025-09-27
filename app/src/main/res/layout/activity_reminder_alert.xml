@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:name=".VitalsActivity" android:exported="false"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@drawable/uu">
+
+    <TextView
+        android:id="@+id/tvMedName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:gravity="center"
+        android:text="Time to Take your medicine....!"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        tools:ignore="HardcodedText,TextContrastCheck" />
+
+    <Button
+        android:id="@+id/btnRingBell"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ring Bell"
+        android:textColor="#263238"
+        android:backgroundTint="@color/buttonColor"
+        tools:ignore="HardcodedText,VisualLintButtonSize" />
+
+
+    <Button
+        android:id="@+id/btnStop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/white"
+        android:text="Stop Ringing"
+        android:textColor="#263238"
+        tools:ignore="HardcodedText,VisualLintButtonSize" />
+</LinearLayout>
+
+

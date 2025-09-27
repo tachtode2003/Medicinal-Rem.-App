@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Medicine Reminder</string>
+
+    <!-- Login / Registration -->
+    <string name="username_hint">Enter Username</string>
+    <string name="password_hint">Enter Password</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="login_success">Login Successful</string>
+    <string name="invalid_credentials">Invalid credentials</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="registered_successfully">Registered Successfully</string>
+
+    <!-- Home Page -->
+    <string name="add_medicine_reminder">Add Medicine Reminder</string>
+    <string name="track_vitals">Track Vitals</string>
+    <string name="view_saved_vitals">View Saved Vitals</string>
+
+    <!-- Add Medicine -->
+    <string name="medicine_name">Medicine Name</string>
+    <string name="select_time">Select Time</string>
+    <string name="set_reminder">Set Reminder</string>
+    <string name="reminder_set">Reminder Set for</string>
+    <string name="enter_medicine_and_time">Please enter medicine name and time</string>
+
+    <!-- Vitals -->
+    <string name="patient_name">Patient Name</string>
+    <string name="blood_pressure_hint">Blood Pressure (e.g., 120/80)</string>
+    <string name="heart_rate_hint">Heart Rate (BPM)</string>
+    <string name="temperature_hint">Body Temperature (°C)</string>
+    <string name="save_vitals">Save Vitals</string>
+    <string name="enter_all_vitals">Please enter all vitals</string>
+    <string name="vitals_saved">Vitals Saved</string>
+
+    <!-- Buttons -->
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <string name="appname">Smart Medicine Reminder</string>
+    <string name="welcome_message">Stay healthy. Never miss a dose!</string>
+    <string name="add_medicine_button">➕ Add Medicine Reminder</string>
+    <string name="track_vitals_button">💓 Track Vitals</string>
+    <string name="delete_reminders_button">🗑 Delete All Reminders</string>
+
+
+    <!-- Notifications -->
+    <string name="reminder_title">Medicine Reminder</string>
+    <string name="reminder_message">Time to take your medicine!</string>
+    <string name="notification_channel_name">Medicine Alerts</string>
+    <string name="notification_channel_desc">Channel for medicine reminders</string>
+    <string name="blood_pressure">bp</string>
+    <string name="heart_rate_bpm">heart</string>
+    <string name="save_vital">save_vitals</string>
+    <string name="smart_medicine_reminder">Smart Medicine Reminder</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary Theme Colors -->
+    <color name="colorPrimary">#4CAF50</color>          <!-- Green -->
+    <color name="colorPrimaryDark">#388E3C</color>      <!-- Darker Green -->
+    <color name="colorAccent">#FF9800</color>           <!-- Orange -->
+
+    <!-- Common UI Colors -->
+    <color name="buttonColor">#4CAF50</color>
+    <color name="textColorPrimary">#263238</color>
+    <color name="textColorSecondary">#546E7A</color>
+
+    <!-- Basic Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Background -->
+    <color name="background">#FAFAFA</color>
+
+    <!-- Danger Color -->
+    <color name="colorDanger">#D32F2F</color>
+
+</resources>
